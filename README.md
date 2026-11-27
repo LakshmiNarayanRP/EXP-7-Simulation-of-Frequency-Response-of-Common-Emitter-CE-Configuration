@@ -11,6 +11,7 @@ Procedure
 5.	Save the file by giving an appropriate file name. 
 6.	Click on the Run option → Advanced → select AC Analysis → enter the required amplitude, time delay and step-time values. 
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
+
 Circuit Diagram
 <img width="1600" height="825" alt="ED-EXP7-CIRCUIT" src="https://github.com/user-attachments/assets/0f75a426-46b0-4d16-9d69-02dfac56da02" />
 
